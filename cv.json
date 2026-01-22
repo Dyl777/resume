@@ -1,0 +1,169 @@
+{
+  "personal_information": {
+    "name": "DYL PADARAN AMBE MUNJO",
+    "headline": "Software Engineer - ML Systems | Java Spring Boot Big Data & Cloud Infrastructure",
+    "contact": {
+      "phone": "+237678918275",
+      "email": "dylpadaran77@gmail.com",
+      "location": "Limbe/Buea/Douala, Cameroon"
+    },
+    "summary": "Software engineer working on backend systems, distributed data pipelines, and machine-learning-driven applications deployed in bandwidth-constrained and failure-prone environments. My work focuses on designing systems that continue to function under data inconsistency, delayed replication, intermittent connectivity, and noisy real-world signals—conditions common in African telecom infrastructure and cloud-edge hybrid deployments."
+  },
+  "education": [
+    {
+      "degree": "B.Eng. Computer Engineering (Level 400)",
+      "institution": "University of Buea",
+      "period": "2022-2026",
+      "focus": [
+        "Networking",
+        "Computer Architecture",
+        "SDLC",
+        "Embedded Systems"
+      ]
+    },
+    {
+      "degree": "GCE Advanced Level",
+      "institution": "INTEG Bilingual College",
+      "period": "2021-2022",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Mathematics",
+        "Mechanics"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Backend Engineer",
+      "company": "PresPrint PLC",
+      "location": "Limbe",
+      "period": "09/2025-12/2025",
+      "responsibilities": [
+        "Built Spring MVC Application for the Paper Waste Auditing & Recycling System",
+        "Designed transaction-safe MySQL schemas (collection_history, audit_logs)",
+        "Implemented JWT-based role-based access control",
+        "Built audit-safe logging and integrity checks for regulatory compliance"
+      ]
+    },
+    {
+      "role": "C# Developer Intern",
+      "company": "Panus",
+      "location": "Buea",
+      "period": "2024",
+      "responsibilities": [
+        "Built desktop applications in C# and Blazor",
+        "Implemented binary and JSON serialization",
+        "Learned LAN-based deployment for multi-terminal hospital software",
+        "Implemented Maximization optimisation to find most optimal way for transport between hospitals during maintenance"
+      ]
+    },
+    {
+      "role": "Java Backend Developer",
+      "company": "School Medickare",
+      "location": "Buea",
+      "period": "01/2024-04/2024",
+      "responsibilities": [
+        "Built a Java Swing + Maven hospital booking system",
+        "Implemented queue and record optimization"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AMMC - Adaptive Multi-Modal Core for Solar Forecasting",
+      "period": "06/2025",
+      "description": "A hybrid forecasting system for tropical solar irradiance, built using 15 years of meteorological data across four Cameroonian towns.",
+      "key_achievements": [
+        "Applied RevIN to normalize non-stationary irradiance and weather distributions",
+        "Designed Adaptive Variate Selection (AVS) to dynamically weight humidity, wind speed, and temperature",
+        "Trained on 108,000 time-series samples in ~15 seconds on a T4 GPU",
+        "Achieved lower RMSE and MAE than SARIMAX and LSTM"
+      ]
+    },
+    {
+      "name": "Distributed Key-Value Storage (IkniteSpace)",
+      "period": "11/2025",
+      "description": "A networked, fault-tolerant storage system built around quorum replication and cluster membership.",
+      "key_achievements": [
+        "Implemented W/R quorums for tunable consistency and partition tolerance",
+        "Designed heartbeat-based membership with multi-failure thresholds",
+        "Built consistent-hash ring for deterministic replica routing",
+        "Engineered multi-mutex concurrency model to prevent I/O blocking"
+      ]
+    },
+    {
+      "name": "Cameroon Law RAG System",
+      "period": "03/2025",
+      "description": "A large-document legal AI assistant for Cameroonian statutes.",
+      "key_achievements": [
+        "OCR pipeline using Tesseract",
+        "Vector embedding and semantic retrieval for legal clauses",
+        "Batch inference layer to reduce Gemini API cost and latency",
+        "Fully Dockerized multi-service deployment"
+      ]
+    },
+    {
+      "name": "Optimal Plant Disease Detection",
+      "period": "02/2025",
+      "description": "Project focused on detecting diseases in plants using machine learning techniques in collaboration with JCIA/AIMS.",
+      "key_achievements": [
+        "Cleaned dataset using perceptual hashing to remove 1,533+ duplicates",
+        "Enhanced VGG16 CNN with class-balanced loss",
+        "Used Stochastic Weight Averaging to stabilize training",
+        "Achieved 99.67% training accuracy"
+      ]
+    }
+  ],
+  "awards_and_certifications": {
+    "awards": [
+      {
+        "title": "3rd Prize (Northern Africa) - Huawei ICT Competition",
+        "track": "Cloud & AI Track Regionals",
+        "date": "03/2025"
+      }
+    ],
+    "certifications": [
+      "HCIP AI",
+      "HCIA-HCIP Cloud Services",
+      "HCIA Datacom (Ongoing)"
+    ]
+  },
+  "skills": {
+    "languages": [
+      "Python",
+      "Java (Spring Boot)",
+      "C",
+      "C++",
+      "Go",
+      "C#",
+      "JavaScript (React)"
+    ],
+    "technologies": [
+      "Docker",
+      "CI/CD",
+      "AWS & Huawei Cloud",
+      "Kafka",
+      "Spark/PySpark",
+      "HDFS",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "HBase"
+    ],
+    "ai_and_modeling": [
+      "RAG",
+      "Vector Embeddings",
+      "Transformer architecture",
+      "CNNs (VGG16, EfficientNet)",
+      "LSTM",
+      "SARIMAX",
+      "ANOVA"
+    ]
+  },
+  "languages_spoken": {
+    "English": "Very very good",
+    "French": "Intermediate"
+  }
+}
